@@ -1,0 +1,1 @@
+Share the app from the PDF selection screen with a QR code or link. The new app icon shows both slides and the timer.

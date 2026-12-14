@@ -48,7 +48,7 @@ The following commands check alignment, align a separate copy if needed, and wri
     "$BT/zipalign" -P 16 4 "$UNSIGNED" "$ALIGNED"
     "$BT/zipalign" -c -P 16 4 "$ALIGNED"
   fi
-  APK="$OUT/OfflinePresenterScreen-1.0.apk"
+  APK="$OUT/OfflinePresenterScreen-1.0.1.apk"
   "$BT/apksigner" sign \
     --ks "$PRESENTER_KEYSTORE" \
     --ks-type PKCS12 --ks-key-alias "$PRESENTER_KEY_ALIAS" --out "$APK" "$ALIGNED"
