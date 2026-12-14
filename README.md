@@ -4,7 +4,10 @@ See your current slide, the next slide, and a countdown on your Android phone wh
 
 [**Download the latest APK**](https://github.com/d-murashkin/offline-presenter-screen/releases/latest) · Android 8.0 or later
 
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Landscape view with the current and next slides side by side, a timer, and navigation controls" width="640">
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Landscape presenter with the current and next slides side by side" width="73%">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="Portrait presenter with the current slide above the next slide" width="23.1%">
+</p>
 
 ## Install
 
