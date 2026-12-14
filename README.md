@@ -19,6 +19,10 @@ Many presentation apps, including PowerPoint, Keynote, and LibreOffice Impress, 
 3. Tap **Open presenter**, then **Start** when you begin speaking. You can pause the timer without changing slides. If you run over, the timer shows how much extra time you’ve used.
 4. Use **Previous** and **Next** on the phone. **The phone doesn’t control the computer.** If the slides get out of sync, tap the slide counter to jump to the right page.
 
+## Share the app
+
+On the PDF selection screen, tap **Share app** below **Open presenter**. A colleague can scan the QR code, or you can tap **Share link** to send the GitHub link. Neither option shares your PDF.
+
 ## Your files and progress
 
 The app keeps one private copy of your PDF and remembers your last slide and talk duration. Keep the original file: importing another deck replaces the copy, and uninstalling removes it.
