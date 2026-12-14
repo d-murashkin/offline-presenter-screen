@@ -2,10 +2,18 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
+    android:viewportWidth="240"
+    android:viewportHeight="240">
     <path
-        android:fillColor="#AEC6FF"
+        android:fillColor="#adebd9"
+        android:pathData="M80,71 H160 A8,8 0,0 1,168 79 V117 A8,8 0,0 1,160 125 H80 A8,8 0,0 1,72 117 V79 A8,8 0,0 1,80 71 Z" />
+    <path
+        android:fillColor="#A8D7FC"
+        android:pathData="M78,134 H130 A6,6 0,0 1,136 140 V164 A6,6 0,0 1,130 170 H78 A6,6 0,0 1,72 164 V140 A6,6 0,0 1,78 134 Z" />
+    <!-- Cut out the hands so the clock also works as a monochrome mask. -->
+    <path
+        android:fillColor="#D5BFFF"
         android:fillType="evenOdd"
-        android:pathData="M32,29 H76 Q81,29 81,34 V58 Q81,63 76,63 H57 V71 L67,76 V79 H41 V76 L51,71 V63 H32 Q27,63 27,58 V34 Q27,29 32,29 Z M33,35 H75 V57 H33 Z" />
+        android:pathData="M158,135.2 A16.8,16.8 0,1 1,158 168.8 A16.8,16.8 0,1 1,158 135.2 Z
+            M156,142.4 A2,2 0,0 1,160 142.4 V150.82 L166.17,154.25 A2,2 0,0 1,164.23 157.75 L157.03,153.75 Q156,153.18 156,152 Z" />
 </vector>
