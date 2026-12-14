@@ -1,12 +1,19 @@
 package dev.presentapp.ui
 
+import android.content.Intent
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -51,5 +58,52 @@ fun SetupScreen(state: PresenterUiState, onImport: () -> Unit, onDuration: (Stri
             enabled = state.deck != null && state.durationMinutes != null && !state.loading && !state.importing,
             modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
         ) { Text("Open presenter") }
+        val showShare = rememberSaveable { mutableStateOf(false) }
+        TextButton(onClick = { showShare.value = true }, modifier = Modifier.align(Alignment.CenterHorizontally)) {
+            Text("Share app")
+        }
+        if (showShare.value) {
+            ShareAppDialog(onDismiss = { showShare.value = false })
+        }
     }
+}
+
+// Regenerate repository_qr.png with qrencode -l Q -s 12 -m 4 when changing this URL.
+private const val REPOSITORY_URL = "https://github.com/d-murashkin/offline-presenter-screen"
+
+@Composable
+private fun ShareAppDialog(onDismiss: () -> Unit) {
+    val context = LocalContext.current
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.app_name)) },
+        text = {
+            BoxWithConstraints {
+                // Keep the entire code visible even when the URL must scroll.
+                val qrSize = minOf(240.dp, maxWidth, maxHeight)
+                Column(
+                    Modifier.fillMaxWidth().verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    Image(
+                        painter = painterResource(R.drawable.repository_qr),
+                        contentDescription = "Scan to open the app on GitHub",
+                        modifier = Modifier.size(qrSize),
+                    )
+                    Text(REPOSITORY_URL)
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = {
+                val send = Intent(Intent.ACTION_SEND).apply {
+                    type = "text/plain"
+                    putExtra(Intent.EXTRA_TEXT, REPOSITORY_URL)
+                }
+                context.startActivity(Intent.createChooser(send, null))
+            }) { Text("Share link") }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Close") } },
+    )
 }
