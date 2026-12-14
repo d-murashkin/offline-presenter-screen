@@ -1,7 +1,7 @@
-Presenter licenses
-==================
+Offline Presenter Screen licenses
+=================================
 
-Presenter: see Presenter-MIT.txt.
+Offline Presenter Screen: see Presenter-MIT.txt.
 
 AndroidX (including Compose, Activity, Lifecycle and Core): Apache-2.0.txt.
 Module-specific texts supplied by upstream are retained under META-INF/androidx

@@ -1,0 +1,12 @@
+Keep your place during a talk, even when you cannot see the projection screen. Import the PDF version of your slides on your phone. No connection to the presentation computer is needed.
+
+• Preview the next slide while you speak.
+• Step through slides or tap the counter to jump to a page.
+• Set a timer for 1 to 240 minutes. Pause and resume it independently of the slides. See elapsed time and overtime.
+• Rotate your phone for a side-by-side view.
+
+Advance the phone and computer separately. The app does not control or sync with the computer. Export PowerPoint or Impress presentations to PDF first.
+
+The app keeps one private copy and remembers your last slide. It needs no internet permission. A cloud provider may need a connection during import.
+
+Use trusted, unprotected PDFs only. The entire document is copied without a size limit. Only the first page is checked on import.

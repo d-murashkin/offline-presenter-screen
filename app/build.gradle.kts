@@ -9,7 +9,7 @@ android {
     useLibrary("android.test.runner")
     useLibrary("android.test.base")
     defaultConfig {
-        applicationId = "dev.presentapp"
+        applicationId = "io.github.d_murashkin.presenter"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

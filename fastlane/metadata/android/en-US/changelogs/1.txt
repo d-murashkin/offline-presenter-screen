@@ -1,0 +1,1 @@
+View the current and next PDF slides, jump to a page and track elapsed time, remaining time and overtime.

@@ -1,0 +1,1 @@
+Zeige die aktuelle und die nächste PDF-Folie an, springe zu einer Seite und behalte Redezeit, Restzeit und Zeitüberschreitung im Blick.

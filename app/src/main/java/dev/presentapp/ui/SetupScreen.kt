@@ -7,9 +7,11 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import dev.presentapp.PresenterUiState
+import dev.presentapp.R
 
 @Composable
 fun SetupScreen(state: PresenterUiState, onImport: () -> Unit, onDuration: (String) -> Unit, onOpen: () -> Unit) {
@@ -17,8 +19,7 @@ fun SetupScreen(state: PresenterUiState, onImport: () -> Unit, onDuration: (Stri
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp),
         verticalArrangement = Arrangement.spacedBy(20.dp),
     ) {
-        Text("Presenter", style = MaterialTheme.typography.headlineLarge)
-        Text("Your offline PDF companion", style = MaterialTheme.typography.titleMedium)
+        Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineLarge)
         Text("Advance slides here independently of the conference PC. Export PowerPoint or Impress slides to PDF before importing.")
         if (state.loading || state.importing) {
             LinearProgressIndicator(Modifier.fillMaxWidth())

@@ -1,0 +1,14 @@
+Behalte bei deinem Vortrag den Überblick, auch wenn du die Leinwand nicht sehen kannst. Importiere deine Folien als PDF auf dem Smartphone. Eine Verbindung zum Präsentationsrechner ist nicht nötig.
+
+• Sieh dir beim Sprechen schon die nächste Folie an.
+• Blättere durch die Folien oder tippe auf den Folienzähler, um zu einer Seite zu springen.
+• Stelle den Timer auf 1 bis 240 Minuten ein und pausiere ihn unabhängig von den Folien. Du siehst auch, wie lange du schon sprichst und wie weit du die Zeit überschritten hast.
+• Drehe das Smartphone ins Querformat, um beide Folien nebeneinander zu sehen.
+
+Schalte die Folien auf Smartphone und Rechner getrennt weiter. Die App steuert den Rechner nicht und synchronisiert sich nicht mit ihm. Exportiere Präsentationen aus PowerPoint oder Impress zuerst als PDF.
+
+Die App speichert eine private Kopie und merkt sich die letzte Folie. Sie benötigt keine Internetberechtigung. Beim Import aus der Cloud kann der Anbieter eine Verbindung benötigen.
+
+Verwende nur vertrauenswürdige PDFs ohne Passwortschutz. Die App kopiert die gesamte Datei ohne Größenbegrenzung und prüft beim Import nur die erste Seite.
+
+Die Benutzeroberfläche ist auf Englisch.
